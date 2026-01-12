@@ -1,0 +1,9 @@
+run-button: >
+  cd /home/damner/code/Designing-Clean-API && mvn spring-boot:run
+
+terminals:
+  - cd /home/damner/code/Designing-Clean-API && mvn spring-boot:run
+
+playground-view: browser
+project-name: Designing-Clean-API
+
